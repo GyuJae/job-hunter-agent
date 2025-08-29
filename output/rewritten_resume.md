@@ -1,0 +1,1 @@
+Could you please share your existing resume (work history, education, skills, projects, etc.)? Once I have that, I’ll rewrite and optimize it—with a targeted summary, reordered bullet points, and ATS-friendly keywords—to align perfectly with the Frontend Engineer (React) position at XYZ Solutions.
